@@ -252,6 +252,10 @@
       "offset": "+96+102",
       "width": 2048
     },
+    "iPad Pro 13 inch (M5)": {
+      "offset": "+118+124",
+      "width": 2064
+    },
     "iPhone 11": {
       "offset": "+75+71",
       "width": 828
